@@ -5,7 +5,7 @@
 
   var cs = document.currentScript;
   var appId = (cs && cs.getAttribute('data-id')) || (document.title || 'default').trim().toLowerCase();
-  var bridgeUrl = (cs && cs.getAttribute('data-b')) || (cs && cs.src ? cs.src.replace(/[^/]+(\?.*)?$/, 'bridge.svg') : '');
+  var bridgeUrl = (cs && cs.getAttribute('data-b')) || (cs && cs.src ? cs.src.replace(/[^/]+(\?.*)?$/, 'ico.svg') : '');
   var force = cs && cs.getAttribute('data-force') === '1';
 
   function runDeferred(){
